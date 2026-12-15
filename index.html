@@ -1,86 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#090909">
-<title>VITAL ORBIT — A World of Its Own</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0b0a">
+<title>VITAL ORBIT | Musk & Splash</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--black:#090909;--panel:#11110f;--gold:#c6a66b;--light:#e8ddc9;--muted:#938b7d;--line:rgba(198,166,107,.25)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--light);font-family:'DM Sans',Arial,sans-serif}a{color:inherit;text-decoration:none}
-.topline{height:34px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid rgba(255,255,255,.07);font-size:9px;letter-spacing:3px;color:#b7a98f;text-transform:uppercase}
-header{height:88px;padding:0 7vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.08);position:sticky;top:0;z-index:20;background:rgba(9,9,9,.88);backdrop-filter:blur(18px)}
-.brand{font:500 25px 'Cormorant Garamond',serif;letter-spacing:5px;color:#ead9b8}.brand small{display:block;text-align:center;font:8px 'DM Sans',sans-serif;letter-spacing:4px;color:#9b8867;margin-top:5px}
-nav{display:flex;align-items:center;gap:38px}nav a{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#bdb4a5;transition:.25s}nav a:hover{color:var(--gold)}
-.nav-cta{border:1px solid var(--line);padding:13px 18px;color:var(--gold)}
-.hero{min-height:calc(100vh - 122px);position:relative;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:90px 10vw 100px;background:radial-gradient(ellipse at 78% 48%,#33291b 0%,#17140f 23%,#090909 61%)}
-.hero:before{content:"";position:absolute;width:680px;height:680px;border:1px solid rgba(198,166,107,.12);border-radius:50%;right:-150px;top:50%;transform:translateY(-50%);box-shadow:0 0 0 55px rgba(198,166,107,.025),0 0 0 110px rgba(198,166,107,.02)}
-.hero-copy{position:relative;z-index:2;max-width:610px}.eyebrow{display:flex;align-items:center;gap:14px;color:var(--gold);font-size:9px;letter-spacing:4px;text-transform:uppercase}.eyebrow:before{content:"";width:36px;height:1px;background:var(--gold)}
-h1{font:300 clamp(68px,8.4vw,122px)/.82 'Cormorant Garamond',serif;letter-spacing:-3px;margin:35px 0 28px;color:#eee5d6}h1 span{display:block;color:var(--gold);font-style:italic;margin:15px 0 0 54px}
-.hero-desc{font:300 15px/2 'DM Sans',sans-serif;color:#aaa092;max-width:390px;letter-spacing:.2px}
-.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:39px}.button{min-width:178px;padding:17px 23px;text-align:center;text-transform:uppercase;font-size:9px;letter-spacing:2px;transition:.3s}.button.gold{background:var(--gold);color:#100e0a;border:1px solid var(--gold)}.button.gold:hover{background:#dfc28e}.button.outline{border:1px solid rgba(232,221,201,.35);color:#e8ddc9}.button.outline:hover{border-color:var(--gold);color:var(--gold)}
-.hero-art{height:510px;position:relative;display:grid;place-items:center;z-index:1}.halo{width:min(430px,85%);aspect-ratio:1;border-radius:50%;border:1px solid rgba(198,166,107,.42);position:absolute;transform:rotate(-22deg)}.halo:before,.halo:after{content:"";position:absolute;inset:23px;border:1px solid rgba(198,166,107,.24);border-radius:50%}.halo:after{inset:58px;border-style:dashed;border-color:rgba(198,166,107,.2)}
-.disc{width:270px;height:350px;border-radius:48% 48% 44% 44%;background:linear-gradient(125deg,#080807 8%,#292116 37%,#9a7947 48%,#2b2115 58%,#090908 88%);box-shadow:inset 18px 0 30px rgba(255,255,255,.06),inset -22px 0 35px #050505,0 30px 100px #000;position:relative;transform:rotate(8deg);display:grid;place-items:center}
-.disc:before{content:"";position:absolute;inset:13px;border:1px solid rgba(224,195,139,.48);border-radius:48% 48% 44% 44%}
-.disc:after{content:"";position:absolute;width:115px;height:115px;border-radius:50%;border:1px solid rgba(230,204,158,.35);top:32px;left:50%;transform:translateX(-50%);box-shadow:0 0 35px rgba(198,166,107,.15)}
-.disc-word{position:relative;z-index:2;text-align:center;font:500 20px/1.2 'Cormorant Garamond',serif;letter-spacing:4px;color:#f1dfbd;text-shadow:0 2px 20px #000;margin-top:95px}.disc-word small{display:block;font:8px 'DM Sans',sans-serif;letter-spacing:3px;margin-top:10px;color:#c6a66b}
-.side-note{position:absolute;font:italic 14px 'Cormorant Garamond',serif;letter-spacing:1px;color:#c9b58f}.side-note.one{top:45px;right:0}.side-note.two{bottom:35px;left:2%}
-.scroll{position:absolute;bottom:28px;left:10vw;color:#776d5d;font-size:8px;letter-spacing:3px;text-transform:uppercase;display:flex;align-items:center;gap:15px}.scroll:before{content:"";height:1px;width:42px;background:var(--gold)}
-.statement{padding:28px 8%;border-block:1px solid var(--line);display:flex;justify-content:center;gap:clamp(18px,5vw,70px);flex-wrap:wrap;color:#b9a47e;font:italic 17px 'Cormorant Garamond',serif;letter-spacing:2px}
-.story{padding:140px 9vw 135px;display:grid;grid-template-columns:.75fr 1.25fr;gap:10vw;align-items:start;background:linear-gradient(180deg,#0b0b0a,#11100e)}
-.story-label{color:var(--gold);font-size:9px;letter-spacing:4px;text-transform:uppercase;padding-top:14px}.story h2{font:300 clamp(42px,5vw,70px)/1.02 'Cormorant Garamond',serif;margin:0;color:#eee4d3}.story h2 em{color:var(--gold)}.story p{max-width:570px;color:#a59b8d;font-size:14px;line-height:2.1;font-weight:300;margin:28px 0 0}
-.values{padding:15px 9vw 125px;background:#11100e;display:grid;grid-template-columns:repeat(3,1fr);gap:1px}.value{padding:38px 30px 42px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.012)}.value .num{font:italic 17px 'Cormorant Garamond',serif;color:var(--gold)}.value h3{font:400 30px 'Cormorant Garamond',serif;margin:22px 0 10px}.value p{font-size:12px;line-height:1.9;color:#928879;max-width:230px}
-.contact{position:relative;text-align:center;padding:125px 7vw 130px;overflow:hidden;background:radial-gradient(ellipse at 50% 120%,#493820 0%,#1a1711 35%,#0b0b0a 72%);border-top:1px solid var(--line)}
-.contact:before,.contact:after{content:"";position:absolute;width:500px;height:500px;border:1px solid rgba(198,166,107,.12);border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%)}.contact:after{width:620px;height:620px}
-.contact-inner{position:relative;z-index:2}.contact .eyebrow{justify-content:center}.contact .eyebrow:after{content:"";width:36px;height:1px;background:var(--gold)}
-.contact h2{font:300 clamp(46px,6vw,78px)/.98 'Cormorant Garamond',serif;margin:30px 0 20px}.contact h2 em{color:var(--gold)}.contact p{color:#aaa092;font-size:13px;line-height:2;max-width:440px;margin:0 auto 30px}
-footer{padding:48px 8vw 24px;background:#080807}.foot{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}.foot-note{font:italic 15px 'Cormorant Garamond',serif;color:#8d806a;margin-top:12px}.foot-links{display:flex;gap:26px;flex-wrap:wrap}.foot-links a{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#a99d89}.foot-links a:hover{color:var(--gold)}.copyright{border-top:1px solid rgba(255,255,255,.08);margin-top:35px;padding-top:20px;color:#635c50;font-size:8px;letter-spacing:2px}
-.whatsapp{position:fixed;right:25px;bottom:24px;z-index:30;background:#b99a61;color:#100e0a;padding:15px 20px;font-size:9px;letter-spacing:1.7px;text-transform:uppercase;box-shadow:0 8px 35px #0009;transition:.25s}.whatsapp:hover{background:#e0c58f;transform:translateY(-3px)}
-@media(max-width:850px){header{padding:0 5vw}nav{gap:18px}.hero{padding:75px 7vw 90px;grid-template-columns:1fr 1fr}.hero-art{height:420px}.disc{width:220px;height:295px}.disc-word{font-size:17px}.story{padding:100px 7vw;gap:6vw}}
-@media(max-width:620px){.topline{font-size:7px;letter-spacing:2px}header{height:75px}.brand{font-size:21px;letter-spacing:3px}nav{display:none}.hero{min-height:auto;display:flex;flex-direction:column;text-align:center;padding:75px 7vw 65px;background:radial-gradient(ellipse at 50% 70%,#352819 0%,#15120e 38%,#090909 75%)}.eyebrow{justify-content:center;font-size:8px;letter-spacing:3px}.eyebrow:before{width:22px}h1{font-size:72px;letter-spacing:-2px;margin:30px 0 25px}h1 span{margin-left:0}.hero-desc{font-size:13px;margin:auto}.actions{justify-content:center;margin-top:30px}.button{min-width:150px;padding:15px 16px}.hero-art{width:100%;height:360px;margin-top:25px}.halo{width:285px}.disc{width:180px;height:245px}.disc:after{width:75px;height:75px;top:26px}.disc-word{font-size:15px;margin-top:65px}.side-note.one{right:0;top:18px}.side-note.two{left:0;bottom:15px}.scroll{display:none}.statement{gap:15px;padding:20px 5%;font-size:14px}.story{display:block;padding:85px 8vw}.story-label{margin-bottom:28px}.story h2{font-size:52px}.values{grid-template-columns:1fr;padding:0 8vw 85px}.value{padding:27px 24px}.value h3{margin:12px 0 5px}.contact{padding:95px 8vw}.contact h2{font-size:53px}.foot{align-items:flex-start}.foot-links{gap:18px;margin-top:22px}.whatsapp{right:14px;bottom:14px;padding:13px 15px;font-size:8px}}
+:root{--bg:#0b0b0a;--panel:#14130f;--gold:#c7a66b;--pale:#eadfc9;--muted:#a49a89;--line:#c7a66b38}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--pale);font-family:'DM Sans',Arial,sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}
+.top{height:32px;display:flex;align-items:center;justify-content:center;background:#15130f;color:#bca477;font-size:8px;letter-spacing:3px;text-transform:uppercase}
+header{height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff14;position:sticky;top:0;z-index:10;background:#0b0b0af2;backdrop-filter:blur(15px)}
+.logo{font:500 25px 'Cormorant Garamond',serif;letter-spacing:5px;color:#e7d4ae}.logo small{display:block;text-align:center;font:8px 'DM Sans',sans-serif;letter-spacing:3px;color:#9f8963;margin-top:4px}
+nav{display:flex;gap:30px}nav a{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#b9b09f}
+.cart-trigger{border:1px solid var(--line);background:transparent;color:var(--pale);padding:12px 17px;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;cursor:pointer}.cart-trigger span{color:var(--gold);margin-left:8px}
+.hero{padding:76px 8% 68px;text-align:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,#3a2d1c 0%,#17140f 33%,#0b0b0a 75%);border-bottom:1px solid var(--line)}
+.hero:before,.hero:after{content:"";position:absolute;width:450px;height:450px;border:1px solid #c7a66b15;border-radius:50%;left:50%;top:5px;transform:translateX(-50%);pointer-events:none}.hero:after{width:540px;height:540px;top:-40px}
+.eyebrow{position:relative;color:var(--gold);font-size:9px;letter-spacing:4px;text-transform:uppercase}
+h1{position:relative;font:400 clamp(53px,7vw,88px)/.95 'Cormorant Garamond',serif;margin:18px 0 12px;color:#f0e5d2}h1 em{color:var(--gold);font-weight:400}
+.hero p{position:relative;color:#a99f8e;font-size:12px;line-height:1.9;max-width:520px;margin:0 auto}
+.toolbar{max-width:1240px;margin:0 auto;padding:34px 5% 24px;display:flex;align-items:center;justify-content:space-between;gap:18px}.count{font:italic 18px 'Cormorant Garamond',serif;color:#c7b58f}.search{width:min(320px,55vw);background:#14130f;border:1px solid var(--line);color:var(--pale);padding:13px 15px;outline:none;font-size:11px}.search:focus{border-color:var(--gold)}.search::placeholder{color:#817867}
+.grid{max-width:1240px;margin:0 auto;padding:0 5% 100px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.product{min-height:218px;background:linear-gradient(145deg,#1a1812,#11110f 70%);border:1px solid #c7a66b2a;position:relative;padding:19px 17px 17px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;transition:.25s}
+.product:hover{transform:translateY(-4px);border-color:#c7a66b88;background:linear-gradient(145deg,#272116,#12110e 70%)}
+.product:before{content:"";position:absolute;width:145px;height:145px;border:1px solid #c7a66b1b;border-radius:50%;right:-62px;top:-65px;box-shadow:0 0 0 16px #c7a66b08,0 0 0 33px #c7a66b06}
+.product-top{position:relative;display:flex;justify-content:space-between;align-items:center;color:#8f8064;font-size:8px;letter-spacing:2px;text-transform:uppercase}
+.product-mark{width:29px;height:29px;border:1px solid #c7a66b55;border-radius:50%;display:grid;place-items:center;color:var(--gold);font:italic 15px 'Cormorant Garamond',serif}
+.product h2{position:relative;font:500 25px/1.05 'Cormorant Garamond',serif;color:#e7dcc8;margin:28px 0 20px;overflow-wrap:anywhere}
+.product-bottom{position:relative;display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid #ffffff16;padding-top:13px}
+.product-bottom small{font-size:8px;letter-spacing:1.4px;text-transform:uppercase;color:#8f8678}
+.add{border:1px solid #c7a66b8a;background:transparent;color:var(--gold);padding:9px 11px;font-size:8px;letter-spacing:1.2px;text-transform:uppercase;cursor:pointer;white-space:nowrap;transition:.2s}.add:hover,.add.added{background:var(--gold);color:#111}
+.empty{grid-column:1/-1;text-align:center;padding:50px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:40px 7% 25px;display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap;background:#080807}.footnote{font:italic 16px 'Cormorant Garamond',serif;color:#96876c;margin-top:8px}.footlinks{display:flex;gap:22px;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#b9ad98}.copyright{width:100%;border-top:1px solid #ffffff14;padding-top:18px;color:#6e6659;font-size:8px;letter-spacing:1.5px}
+.overlay{position:fixed;inset:0;background:#000a;z-index:30;opacity:0;visibility:hidden;transition:.25s}.overlay.open{opacity:1;visibility:visible}
+.drawer{position:fixed;z-index:31;right:0;top:0;height:100%;width:min(440px,100%);background:#11100d;border-left:1px solid var(--line);transform:translateX(102%);transition:.3s;padding:25px;display:flex;flex-direction:column}.drawer.open{transform:translateX(0)}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px}.drawer-head h2{font:400 35px 'Cormorant Garamond',serif;margin:0}.close{background:none;border:0;color:var(--pale);font-size:25px;cursor:pointer}.cart-items{overflow:auto;flex:1;padding:12px 0}.cart-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:15px 0;border-bottom:1px solid #ffffff15}.cart-row strong{font:500 20px 'Cormorant Garamond',serif}.qty{display:flex;align-items:center;gap:10px}.qty button{width:26px;height:26px;border:1px solid var(--line);background:transparent;color:var(--gold);cursor:pointer}.qty span{min-width:14px;text-align:center;font-size:12px}.remove{background:none;border:0;color:#8e8069;font-size:10px;cursor:pointer}
+.cart-empty{color:#9f9585;text-align:center;font:italic 19px 'Cormorant Garamond',serif;margin:auto}.drawer-foot{border-top:1px solid var(--line);padding-top:18px}.drawer-foot p{font-size:11px;line-height:1.7;color:#a99e8d}.checkout{width:100%;border:0;background:var(--gold);color:#100e0a;padding:17px;text-transform:uppercase;font-size:9px;letter-spacing:2px;font-weight:600;cursor:pointer}.checkout:disabled{opacity:.35;cursor:not-allowed}
+.wa-float{position:fixed;bottom:18px;right:18px;z-index:8;background:#c7a66b;color:#100e0a;padding:13px 17px;font-size:9px;letter-spacing:1.4px;text-transform:uppercase;box-shadow:0 5px 25px #0008}
+@media(max-width:950px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){header{height:72px;padding:0 5%}.logo{font-size:21px;letter-spacing:3px}nav{display:none}.cart-trigger{padding:10px 12px}.hero{padding:64px 7% 55px}h1{font-size:60px}.toolbar{padding:26px 5%;align-items:flex-start;flex-direction:column}.search{width:100%}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0 4% 80px}.product{min-height:190px;padding:14px 12px}.product h2{font-size:22px;margin:25px 0 18px}.add{padding:8px 9px;font-size:7px}.product-bottom small{font-size:7px}.wa-float{bottom:12px;right:12px}}
+@media(max-width:380px){.grid{grid-template-columns:1fr 1fr}.product h2{font-size:20px}}
 </style>
 </head>
 <body>
-<div class="topline">A considered world of fragrance &nbsp;·&nbsp; Lebanon</div>
-<header>
-  <a class="brand" href="#home">VITAL ORBIT<small>THE ART OF PRESENCE</small></a>
-  <nav><a href="#home">Home</a><a href="#philosophy">Our world</a><a class="nav-cta" href="#contact">Get in touch</a></nav>
-</header>
-<main>
-<section class="hero" id="home">
-  <div class="hero-copy">
-    <div class="eyebrow">Beyond the ordinary</div>
-    <h1>Make it<br><span>unforgettable.</span></h1>
-    <p class="hero-desc">A world shaped by character, defined by elegance, and remembered long after the moment has passed. Welcome to VITAL ORBIT.</p>
-    <div class="actions"><a class="button gold" href="#contact">Enter our world</a><a class="button outline" href="#philosophy">Discover our story</a></div>
-  </div>
-  <div class="hero-art" aria-label="Abstract gold and black VITAL ORBIT artwork">
-    <div class="halo"></div><div class="disc"><div class="disc-word">VITAL<br>ORBIT<small>EST. WITH INTENTION</small></div></div>
-    <div class="side-note one">Presence, perfected.</div><div class="side-note two">An identity of your own</div>
-  </div>
-  <div class="scroll">Scroll to explore</div>
+<div class="top">VITAL ORBIT &nbsp;·&nbsp; THE ART OF PRESENCE &nbsp;·&nbsp; LEBANON</div>
+<header><a class="logo" href="#">VITAL ORBIT<small>THE ART OF PRESENCE</small></a><nav><a href="#collection">Collection</a><a href="#footer">Contact</a></nav><button class="cart-trigger" onclick="openCart()">Your Cart <span id="cartCount">0</span> &nbsp; ◇</button></header>
+<section class="hero"><div class="eyebrow">The fragrance collection</div><h1>Musk <em>&</em> Splash</h1><p>Explore the Musk & Splash collection. Choose your favourites and add them to your cart — send your complete order in one WhatsApp message.</p></section>
+<section id="collection">
+<div class="toolbar"><div class="count"><span id="shownCount">31</span> fragrances to discover</div><input id="search" class="search" type="search" placeholder="Search fragrances..." aria-label="Search fragrances"></div>
+<div class="grid" id="productGrid"></div>
 </section>
-<div class="statement"><span>CHARACTER</span><span>✧</span><span>REFINEMENT</span><span>✧</span><span>INDIVIDUALITY</span></div>
-<section class="story" id="philosophy">
-  <div class="story-label">01 &nbsp; — &nbsp; The philosophy</div>
-  <div><h2>Not simply a detail.<br><em>A lasting impression.</em></h2><p>VITAL ORBIT is built around the belief that the smallest details can say the most. A modern expression of confidence and individuality, created for people who choose their own kind of elegance.</p></div>
-</section>
-<section class="values">
-  <div class="value"><div class="num">01 /</div><h3>Character</h3><p>Distinctive by nature. Confident without saying a word.</p></div>
-  <div class="value"><div class="num">02 /</div><h3>Refinement</h3><p>Considered details, timeless taste, and a quieter kind of luxury.</p></div>
-  <div class="value"><div class="num">03 /</div><h3>Individuality</h3><p>Your presence is your signature. Make it unmistakably yours.</p></div>
-</section>
-<section class="contact" id="contact"><div class="contact-inner">
-  <div class="eyebrow">The conversation begins here</div>
-  <h2>Discover the world<br><em>of VITAL ORBIT.</em></h2>
-  <p>For enquiries and updates, connect with us directly. We would love to hear from you.</p>
-  <a class="button gold" href="https://wa.me/96176665679?text=Hello%20VITAL%20ORBIT%2C%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener">Contact us on WhatsApp ↗</a>
-</div></section>
-</main>
-<footer><div class="foot"><div><a class="brand" href="#home">VITAL ORBIT<small>THE ART OF PRESENCE</small></a><div class="foot-note">An identity of your own.</div></div><div class="foot-links"><a href="#home">Home</a><a href="#philosophy">Our world</a><a href="#contact">Contact</a><a href="https://wa.me/96176665679" target="_blank" rel="noopener">WhatsApp</a></div></div><div class="copyright">© 2026 VITAL ORBIT. ALL RIGHTS RESERVED. &nbsp;·&nbsp; LEBANON</div></footer>
-<a class="whatsapp" href="https://wa.me/96176665679?text=Hello%20VITAL%20ORBIT%2C%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener">WhatsApp ↗</a>
-</body>
-</html>
+<footer id="footer"><div><a class="logo" href="#">VITAL ORBIT<small>THE ART OF PRESENCE</small></a><div class="footnote">A signature that stays with you.</div></div><div class="footlinks"><a href="#collection">Musk & Splash</a><a href="https://wa.me/96176665679">WhatsApp</a></div><div class="copyright">© 2026 VITAL ORBIT. ALL RIGHTS RESERVED.</div></footer>
+<a class="wa-float" href="https://wa.me/96176665679" target="_blank" rel="noopener">WhatsApp ↗</a>
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping cart">
+ <div class="drawer-head"><h2>Your Cart</h2><button class="close" onclick="closeCart()" aria-label="Close cart">×</button></div>
+ <div class="cart-items" id="cartItems"></div>
+ <div class="drawer-foot"><p>Your selected fragrances will be sent together in one WhatsApp order. Prices and availability can be confirmed with the shop.</p><button class="checkout" id="checkout" onclick="sendOrder()" disabled>Send order via WhatsApp ↗</button></div>
+</aside>
+<script>
+const products = ["Bonbon V&R", "Vanilla Lace VS", "Coco Cherry", "Pure Seduction VS", "Berries Passion", "Musk Al Tahara Liquid", "Paramis Bebe Blue", "Paramis Bebe Pink", "Moon Sparkle Escada", "Coco Vanille", "Love Spell VS", "Sorbetto Rosso Escada", "Musk El Remmen Liquid", "Fiesta Karioka Escada", "Turquoise Summer Escada", "Senses", "Coconut Passion", "Musk Tout Barre Liquid", "Fel (فل)", "Zaher El Laymoun (زهر الليمون)", "Laylit Gharam (ليلة غرام)", "Gardenia", "Da2it Alb (دقة قلب)", "Strawberry Essence", "Super Man", "Rosetulip Musk", "Gardenia Love", "Musk El Tout I 7elo", "Baby Johnson", "Cappuccino Musk Gel", "Lavender"];
+const cart = {};
+const grid = document.getElementById('productGrid');
+const search = document.getElementById('search');
+function renderProducts(filter=''){
+ const list=products.filter(p=>p.toLowerCase().includes(filter.toLowerCase()));
+ document.getElementById('shownCount').textContent=list.length;
+ grid.innerHTML=list.length?list.map((p)=>`<article class="product"><div class="product-top"><span>Musk & Splash</span><span class="product-mark">V</span></div><h2>${escapeHtml(p)}</h2><div class="product-bottom"><small>Fragrance</small><button class="add ${cart[p]?'added':''}" onclick="addToCart('${escapeJs(p)}')">${cart[p]?'Added ✓': '＋ Add to cart'}</button></div></article>`).join(''):'<div class="empty">No fragrances match your search.</div>';
+}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function escapeJs(s){return s.replace(/\\/g,'\\\\').replace(/'/g,"\\'");}
+function addToCart(p){cart[p]=(cart[p]||0)+1;updateCart();renderProducts(search.value);}
+function changeQty(p,d){cart[p]=(cart[p]||0)+d;if(cart[p]<=0)delete cart[p];updateCart();renderProducts(search.value);}
+function removeItem(p){delete cart[p];updateCart();renderProducts(search.value);}
+function updateCart(){
+ const entries=Object.entries(cart);const total=entries.reduce((n,[p,q])=>n+q,0);
+ document.getElementById('cartCount').textContent=total;
+ document.getElementById('checkout').disabled=!total;
+ document.getElementById('cartItems').innerHTML=entries.length?entries.map(([p,q])=>`<div class="cart-row"><div><strong>${escapeHtml(p)}</strong><br><button class="remove" onclick="removeItem('${escapeJs(p)}')">Remove</button></div><div class="qty"><button onclick="changeQty('${escapeJs(p)}',-1)">−</button><span>${q}</span><button onclick="changeQty('${escapeJs(p)}',1)">+</button></div></div>`).join(''):'<div class="cart-empty">Your cart is waiting for a favourite.</div>';
+}
+function openCart(){document.getElementById('overlay').classList.add('open');document.getElementById('drawer').classList.add('open');}
+function closeCart(){document.getElementById('overlay').classList.remove('open');document.getElementById('drawer').classList.remove('open');}
+function sendOrder(){
+ const entries=Object.entries(cart);if(!entries.length)return;
+ const lines=entries.map(([p,q])=>`- ${p} x ${q}`).join('\n');
+ const total=entries.reduce((n,[p,q])=>n+q,0);
+ const message=`Hello VITAL ORBIT,\n\nI would like to place an order for the following Musk & Splash fragrances:\n${lines}\n\nTotal items: ${total}\n\nPlease confirm availability and the total price. Thank you!`;
+ window.open('https://wa.me/96176665679?text='+encodeURIComponent(message),'_blank','noopener');
+}
+search.addEventListener('input',e=>renderProducts(e.target.value));
+renderProducts();updateCart();
+</script>
+</body></html>
